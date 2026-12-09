@@ -1,6 +1,8 @@
 import unittest
+from unittest.mock import MagicMock
 
-from tap_ga4.discover import is_valid_alphanumeric_name, to_snake_case
+from tap_ga4.discover import (add_dimensions_to_schema, add_metrics_to_schema,
+                              is_valid_alphanumeric_name, to_snake_case)
 
 
 class TestCanonicalization(unittest.TestCase):
@@ -44,3 +46,32 @@ class TestInvalidMetrics(unittest.TestCase):
     def test_invalid_metric_non_ascii(self):
         api_name = "ÜwÜ"
         self.assertFalse(is_valid_alphanumeric_name(api_name))
+
+
+class TestSingleTypeSchema(unittest.TestCase):
+    """
+    Each field has one type, so Postgres targets don't split it into
+    __i/__f or __t/__s columns.
+    """
+
+    @staticmethod
+    def _field(api_name, type_name=None):
+        field = MagicMock()
+        field.api_name = api_name
+        field.type_.name = type_name
+        return field
+
+    def test_integer_metric_is_integer_only(self):
+        schema = {"properties": {}}
+        add_metrics_to_schema(schema, {"sessions": self._field("sessions", "TYPE_INTEGER")})
+        self.assertEqual({"type": ["integer", "null"]}, schema["properties"]["sessions"])
+
+    def test_currency_metric_is_number_only(self):
+        schema = {"properties": {}}
+        add_metrics_to_schema(schema, {"item_revenue": self._field("itemRevenue", "TYPE_CURRENCY")})
+        self.assertEqual({"type": ["number", "null"]}, schema["properties"]["item_revenue"])
+
+    def test_date_is_date_time_only(self):
+        schema = {"properties": {}}
+        add_dimensions_to_schema(schema, {"date": self._field("date")})
+        self.assertEqual({"type": ["string", "null"], "format": "date-time"}, schema["properties"]["date"])

@@ -5,7 +5,8 @@ from unittest.mock import MagicMock
 from singer import CatalogEntry, utils
 from tap_ga4.sync import (DEFAULT_CONVERSION_WINDOW, generate_sdc_record_hash,
                           get_report_start_date, generate_report_dates,
-                          sort_and_shuffle_streams)
+                          sort_and_shuffle_streams, transform_datetimes,
+                          transform_integer_metrics)
 
 
 class TestRecordHashing(unittest.TestCase):
@@ -189,3 +190,36 @@ class TestStreamShuffling(unittest.TestCase):
         actual_streams = [stream.tap_stream_id for stream in actual]
         expected_streams = ["stream5", "stream1", "stream2", "stream3", "stream4"]
         self.assertEqual(expected_streams, actual_streams)
+
+
+class TestSingleTypeValues(unittest.TestCase):
+    """Values GA4 can return that the single-type schema would otherwise reject."""
+
+    schema = {"properties": {"sessions": {"type": ["integer", "null"]},
+                             "item_revenue": {"type": ["number", "null"]},
+                             "hour": {"type": ["integer", "string", "null"]}}}
+
+    def test_valid_date_is_parsed(self):
+        rec = transform_datetimes("report", {"date": "20261120"})
+        self.assertEqual("2026-11-20T00:00:00.000000Z", rec["date"])
+
+    def test_other_date_becomes_null(self):
+        rec = transform_datetimes("report", {"date": "(other)", "sessions": "5"})
+        self.assertIsNone(rec["date"])
+        self.assertEqual("5", rec["sessions"])
+
+    def test_whole_float_becomes_integer(self):
+        rec = transform_integer_metrics("report", {"sessions": "12.0"}, self.schema)
+        self.assertEqual(12, rec["sessions"])
+
+    def test_integer_string_becomes_integer(self):
+        rec = transform_integer_metrics("report", {"sessions": "1234"}, self.schema)
+        self.assertEqual(1234, rec["sessions"])
+
+    def test_fraction_is_rounded(self):
+        rec = transform_integer_metrics("report", {"sessions": "12.5"}, self.schema)
+        self.assertEqual(13, rec["sessions"])
+
+    def test_other_fields_untouched(self):
+        rec = {"item_revenue": "49.99", "hour": "(other)", "sessions": None}
+        self.assertEqual(dict(rec), transform_integer_metrics("report", rec, self.schema))
