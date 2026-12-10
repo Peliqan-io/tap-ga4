@@ -1,6 +1,7 @@
 import hashlib
 import json
 from datetime import datetime, timedelta
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 import singer
 from singer import Transformer, get_bookmark, metadata, utils
 from google.analytics.data_v1beta.types import (Metric, Dimension)
@@ -120,14 +121,38 @@ def parse_datetime(field_name, value, fmt=singer.utils.DATETIME_FMT_SAFE):
 
 
 def transform_datetimes(report_name, rec):
-    """ Datetimes have a compressed format, so this ensures they parse correctly. """
+    """
+    Datetimes have a compressed format, so this ensures they parse correctly.
+    A value that is not a datetime, like "(other)", becomes null: the schema
+    only allows a date-time.
+    """
     row_limit_reached = False
     for field_name, value in rec.items():
         if value and field_name in DATETIME_FORMATS:
-            rec[field_name], is_valid_datetime = parse_datetime(field_name, value)
+            parsed, is_valid_datetime = parse_datetime(field_name, value)
+            rec[field_name] = parsed if is_valid_datetime else None
             row_limit_reached = row_limit_reached or (not is_valid_datetime and value == "(other)")
     if row_limit_reached:
         LOGGER.warning("Row limit reached for report: %s. See https://support.google.com/analytics/answer/9309767 for more info.", report_name)
+    return rec
+
+
+def transform_integer_metrics(report_name, rec, schema):
+    """
+    GA4 sometimes returns a float like "12.0" for an integer metric. The schema
+    only allows integers, so convert it, rounding (with a warning) if needed.
+    """
+    for field_name, value in rec.items():
+        if value in (None, "") or schema["properties"].get(field_name, {}).get("type") != ["integer", "null"]:
+            continue
+        try:
+            number = Decimal(value)
+        except InvalidOperation:
+            continue
+        whole = number.to_integral_value(rounding=ROUND_HALF_UP)
+        if number != whole:
+            LOGGER.warning("Rounded %s=%s to %s for report: %s", field_name, value, whole, report_name)
+        rec[field_name] = int(whole)
     return rec
 
 
@@ -192,10 +217,10 @@ def sync_report(client, schema, report, start_date, end_date, request_window_siz
                     for row in response.rows:
                         time_extracted = singer.utils.now()
                         rec = row_to_record(report, row, dimension_headers, metric_headers)
+                        rec = transform_datetimes(report["name"], rec)
+                        rec = transform_integer_metrics(report["name"], rec, schema)
                         singer.write_record(report["name"],
-                                            transformer.transform(
-                                                transform_datetimes(report["name"], rec),
-                                                schema),
+                                            transformer.transform(rec, schema),
                                             time_extracted=time_extracted)
                         counter.increment()
         singer.write_bookmark(state,

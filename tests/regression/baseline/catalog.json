@@ -700,26 +700,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -732,7 +721,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -745,7 +733,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -761,7 +748,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -1480,26 +1466,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -1512,7 +1487,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -1525,7 +1499,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -1541,7 +1514,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -2260,26 +2232,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -2292,7 +2253,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -2305,7 +2265,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -2321,7 +2280,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3040,26 +2998,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3072,7 +3019,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3085,7 +3031,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3101,7 +3046,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3817,26 +3761,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3849,7 +3782,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3862,7 +3794,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -3878,7 +3809,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -4597,26 +4527,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -4629,7 +4548,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -4642,7 +4560,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -4658,7 +4575,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -5374,26 +5290,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -5406,7 +5311,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -5419,7 +5323,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -5435,7 +5338,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6151,26 +6053,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6183,7 +6074,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6196,7 +6086,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6212,7 +6101,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6962,26 +6850,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -6994,7 +6871,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7016,7 +6892,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7029,7 +6904,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7779,26 +7653,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7811,7 +7674,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7833,7 +7695,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -7846,7 +7707,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -8596,26 +8456,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -8628,7 +8477,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -8650,7 +8498,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -8663,7 +8510,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -9413,26 +9259,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -9445,7 +9280,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -9467,7 +9301,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -9480,7 +9313,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -10227,26 +10059,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -10259,7 +10080,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -10281,7 +10101,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -10294,7 +10113,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11041,26 +10859,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11073,7 +10880,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11095,7 +10901,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11108,7 +10913,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11624,26 +11428,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -11671,7 +11464,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           }
@@ -11893,21 +11685,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_name": {
             "type": [
@@ -11927,7 +11709,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           }
@@ -12725,33 +12506,21 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -12761,7 +12530,6 @@
           "screen_page_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -12774,7 +12542,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -13584,33 +13351,21 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -13620,7 +13375,6 @@
           "screen_page_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -13633,7 +13387,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -14443,33 +14196,21 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -14479,7 +14220,6 @@
           "screen_page_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -14492,7 +14232,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -15308,33 +15047,21 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -15344,7 +15071,6 @@
           "screen_page_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -15357,7 +15083,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -16317,21 +16042,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_name": {
             "type": [
@@ -16348,21 +16063,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -17319,21 +17031,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_id": {
             "type": [
@@ -17350,21 +17052,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -18321,21 +18020,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_category": {
             "type": [
@@ -18352,21 +18041,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -19323,21 +19009,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_category2": {
             "type": [
@@ -19354,21 +19030,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -20325,21 +19998,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_category3": {
             "type": [
@@ -20356,21 +20019,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -21327,21 +20987,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_category4": {
             "type": [
@@ -21358,21 +21008,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -22329,21 +21976,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_category5": {
             "type": [
@@ -22360,21 +21997,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -23331,21 +22965,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_brand": {
             "type": [
@@ -23362,21 +22986,18 @@
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -23991,21 +23612,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "item_id": {
             "type": [
@@ -24022,7 +23633,6 @@
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -24660,21 +24270,11 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "property_id": {
             "type": "string"
@@ -24682,14 +24282,12 @@
           "publisher_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "publisher_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -25324,21 +24922,11 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "property_id": {
             "type": "string"
@@ -25346,14 +24934,12 @@
           "publisher_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "publisher_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -26000,21 +25586,11 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "property_id": {
             "type": "string"
@@ -26022,14 +25598,12 @@
           "publisher_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "publisher_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -26670,21 +26244,11 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "property_id": {
             "type": "string"
@@ -26692,14 +26256,12 @@
           "publisher_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "publisher_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -27135,26 +26697,15 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -27176,7 +26727,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -27898,26 +27448,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -27930,14 +27469,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -27959,7 +27496,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -28687,26 +28223,15 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -28719,14 +28244,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -28742,7 +28265,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -29464,26 +28986,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -29496,7 +29007,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -29509,7 +29019,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -29525,7 +29034,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -30453,26 +29961,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -30485,14 +29982,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -30508,7 +30003,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -31442,26 +30936,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -31474,14 +30957,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -31497,7 +30978,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -32437,26 +31917,15 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -32469,14 +31938,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -32492,7 +31959,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -33220,26 +32686,15 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -33252,14 +32707,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -33275,7 +32728,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -33987,21 +33439,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "device_category": {
             "type": [
@@ -34012,7 +33454,6 @@
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -34025,14 +33466,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -34048,7 +33487,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -34770,21 +34208,11 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "device_model": {
             "type": [
@@ -34795,7 +34223,6 @@
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -34808,14 +34235,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -34831,7 +34256,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -35553,26 +34977,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -35585,14 +34998,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -35614,7 +35025,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -36342,26 +35752,15 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -36374,14 +35773,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -36397,7 +35794,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37119,26 +36515,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37151,14 +36536,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37180,7 +36563,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37902,26 +37284,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37934,14 +37305,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -37963,7 +37332,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -38654,26 +38022,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -38686,14 +38043,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -38709,7 +38064,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -39431,26 +38785,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -39463,14 +38806,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -39492,7 +38833,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -40214,26 +39554,15 @@
             "type": "string"
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -40246,14 +39575,12 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -40275,7 +39602,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -70579,28 +69905,24 @@
           "active1_day_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "active28_day_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "active7_day_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "active_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -70631,14 +69953,12 @@
           "add_to_carts": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "advertiser_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -70663,7 +69983,6 @@
           "advertiser_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -70772,7 +70091,6 @@
           "checkouts": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -70965,7 +70283,6 @@
           "crash_affected_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -71006,55 +70323,25 @@
             ]
           },
           "date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "date_hour": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "date_hour_minute": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "dau_per_mau": {
             "type": [
@@ -71217,14 +70504,12 @@
           "ecommerce_purchases": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "engaged_sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -71237,7 +70522,6 @@
           "event_count": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -71278,21 +70562,11 @@
             ]
           },
           "first_session_date": {
-            "anyOf": [
-              {
-                "format": "date-time",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            ]
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
           },
           "first_time_purchaser_rate": {
             "type": [
@@ -71303,7 +70577,6 @@
           "first_time_purchasers": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -71995,7 +71268,6 @@
           "item_list_click_events": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72026,7 +71298,6 @@
           "item_list_view_events": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72093,63 +71364,54 @@
           "item_view_events": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_added_to_cart": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_checked_out": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_clicked_in_list": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_clicked_in_promotion": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_purchased": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed_in_list": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "items_viewed_in_promotion": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72162,56 +71424,48 @@
           "key_events_ads_conversion__sign_up__page_load_https_1": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_ads_conversion__submit_lead_form__page_l_1": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_app_signup_button": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_contact_form_submission": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_conversion_event_purchase": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_conversion_event_purchase_1": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_conversion_event_signup": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "key_events_purchase": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72382,7 +71636,6 @@
           "new_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72473,14 +71726,12 @@
           "organic_google_search_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "organic_google_search_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72548,14 +71799,12 @@
           "promotion_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "promotion_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72565,14 +71814,12 @@
           "publisher_ad_clicks": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
           "publisher_ad_impressions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72705,7 +71952,6 @@
           "screen_page_views": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -72730,7 +71976,6 @@
           "scrolled_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -73295,7 +72540,6 @@
           "sessions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -73380,7 +72624,6 @@
           "total_purchasers": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -73393,7 +72636,6 @@
           "total_users": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },
@@ -73406,7 +72648,6 @@
           "transactions": {
             "type": [
               "integer",
-              "number",
               "null"
             ]
           },

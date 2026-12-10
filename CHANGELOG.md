@@ -1,4 +1,7 @@
 # Changelog
+## v0.1.8
+  * One type per field: count metrics are integer only and date fields are date-time only, so Postgres targets no longer split them into `__i`/`__f` and `__t`/`__s` columns. `(other)` dates become null and whole-number floats like `12.0` become integers [PQ-4738]
+
 ## v0.1.7
   * Add `traffic_acq_session_default_channel_group_ecommerce_report` (date, sessionDefaultChannelGroup: sessions, addToCarts, ecommercePurchases, purchaseRevenue) [PQ-4738]
 

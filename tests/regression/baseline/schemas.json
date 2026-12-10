@@ -8,26 +8,15 @@
         "type": "string"
       },
       "date": {
-        "anyOf": [
-          {
-            "format": "date-time",
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          {
-            "type": [
-              "string",
-              "null"
-            ]
-          }
+        "format": "date-time",
+        "type": [
+          "string",
+          "null"
         ]
       },
       "engaged_sessions": {
         "type": [
           "integer",
-          "number",
           "null"
         ]
       },
@@ -40,14 +29,12 @@
       "event_count": {
         "type": [
           "integer",
-          "number",
           "null"
         ]
       },
       "new_users": {
         "type": [
           "integer",
-          "number",
           "null"
         ]
       },
@@ -63,7 +50,6 @@
       "total_users": {
         "type": [
           "integer",
-          "number",
           "null"
         ]
       },

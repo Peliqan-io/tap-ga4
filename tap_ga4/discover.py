@@ -54,7 +54,9 @@ def add_metrics_to_schema(schema, metrics):
     for metric in metrics.keys():
         metric_type = metrics[metric].type_.name
         if metric_type == "TYPE_INTEGER":
-            schema["properties"][metric] = {"type": ["integer", "number", "null"]}
+            # One type only: two types make Postgres targets split the column into
+            # __i and __f. sync.transform_integer_metrics handles values like "12.0".
+            schema["properties"][metric] = {"type": ["integer", "null"]}
         elif metric_type in FLOAT_TYPES:
             schema["properties"][metric] = {"type": ["number", "null"]}
         else:
@@ -68,13 +70,12 @@ def add_dimensions_to_schema(schema, dimensions):
         if dimensions[dimension].api_name in DIMENSION_INTEGER_FIELD_OVERRIDES:
             schema["properties"][dimension] =  {"type": ["integer", "string", "null"]}
         elif dimensions[dimension].api_name in DIMENSION_DATETIME_FIELD_OVERRIDES:
-            # datetime is not always a valid datetime string
-            # https://support.google.com/analytics/answer/9309767
-            schema["properties"][dimension] = \
-                {"anyOf": [
-                    {"type": ["string", "null"], "format": "date-time"},
-                    {"type": ["string", "null"]}
-                ]}
+            # One type only: two types make Postgres targets split the column into
+            # __t and __s. GA4 sometimes returns a non-date such as "(other)"
+            # (https://support.google.com/analytics/answer/9309767);
+            # sync.transform_datetimes turns those into null before the record
+            # is checked against this schema.
+            schema["properties"][dimension] = {"type": ["string", "null"], "format": "date-time"}
         else:
             schema["properties"][dimension] = {"type": ["string", "null"]}
 
