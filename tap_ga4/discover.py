@@ -70,9 +70,11 @@ def add_dimensions_to_schema(schema, dimensions):
         if dimensions[dimension].api_name in DIMENSION_INTEGER_FIELD_OVERRIDES:
             schema["properties"][dimension] =  {"type": ["integer", "string", "null"]}
         elif dimensions[dimension].api_name in DIMENSION_DATETIME_FIELD_OVERRIDES:
-            # datetime is not always a valid datetime string (e.g. "(other)")
-            # https://support.google.com/analytics/answer/9309767
-            # sync.transform_datetimes stores those as null, so one type is enough.
+            # One type only: two types make Postgres targets split the column into
+            # __t and __s. GA4 sometimes returns a non-date such as "(other)"
+            # (https://support.google.com/analytics/answer/9309767);
+            # sync.transform_datetimes turns those into null before the record
+            # is checked against this schema.
             schema["properties"][dimension] = {"type": ["string", "null"], "format": "date-time"}
         else:
             schema["properties"][dimension] = {"type": ["string", "null"]}
